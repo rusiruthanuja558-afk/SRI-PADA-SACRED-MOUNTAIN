@@ -1,11 +1,26 @@
-<div align="center">
+# Sri Pada – Sacred Mountain (ශ්‍රී පාදස්ථානය – සිරිපාදේ)
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Designed & Developed by **RIXORA STUDIO** ([rixorastudio.rixorastudio.workers.dev](https://rixorastudio.rixorastudio.workers.dev/)).
 
-  <h1>Built with AI Studio</h2>
+An interactive digital exhibition, authentic Sri Pada photography archive, bilingual (English / Sinhala) heritage timeline, pilgrimage route guide, and integrated Sri Pada 1600 showcase dedicated to Sri Pada (Adam's Peak), Sri Lanka.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Replacing Media Assets
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+All photographs, placeholders, and video links are centralized in `src/config/media.ts`. Authentic Creative Commons Sri Pada photographs live in `src/assets/photos/`, and any marked media placeholder can be replaced directly in `src/config/media.ts` along with licensed `.mp4` or official YouTube URLs.
 
-</div>
+## Development & Build
+
+```bash
+npm install
+npm run dev
+npm run build
+```
+
+## Cloudflare Workers Deployment
+
+Configured via `wrangler.jsonc` serving `./dist` with single-page-application fallback:
+
+```bash
+bun run build
+npx wrangler deploy
+```
